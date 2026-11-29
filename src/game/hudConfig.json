@@ -1,0 +1,47 @@
+{
+  "hp": {
+    "lowThresholdPct": 30,
+    "midThresholdPct": 60,
+    "segmentStep": 25,
+    "ghostDelayMs": 260,
+    "growPulseMs": 420,
+    "minBarWidthPx": 148,
+    "maxBarWidthPx": 236,
+    "widthBasePx": 92,
+    "widthPerMaxHpPx": 0.56
+  },
+  "streak": {
+    "minVisible": 3
+  },
+  "boss": {
+    "maxDisplayed": 2
+  },
+  "compass": {
+    "sizePx": 84,
+    "ringRadius": 45,
+    "knotsMultiplier": 22,
+    "shiftFlashThreshold": 0.22
+  },
+  "minimap": {
+    "canvasWidth": 156,
+    "canvasHeight": 114,
+    "centerYRatio": 0.53,
+    "radiusX": 64,
+    "radiusY": 36,
+    "maxAltPx": 19,
+    "frameIntervalMs": 50
+  },
+  "altimeter": {
+    "tickCount": 7
+  },
+  "windStrata": {
+    "low": { "code": "LOW", "label": "Updraft", "color": "#6ee7b7" },
+    "mid": { "code": "MID", "label": "Trade Wind", "color": "#e6be6c" },
+    "jet": { "code": "JET", "label": "Jet Stream", "color": "#7dd3fc" }
+  },
+  "windStances": {
+    "tailwind": { "label": "TAIL", "hint": "Fast · Rapid", "color": "#38bdf8" },
+    "crosswind": { "label": "CROSS", "hint": "Wide · Pierce", "color": "#f3cf7a" },
+    "headwind": { "label": "HEAD", "hint": "Heavy · Crit", "color": "#fb7185" }
+  }
+}

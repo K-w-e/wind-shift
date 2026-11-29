@@ -1,0 +1,430 @@
+{
+  "defaultMapId": "azure_archipelago",
+  "maps": [
+    {
+      "id": "azure_archipelago",
+      "name": "Azure Archipelago",
+      "subtitle": "Sunlit Trade Winds",
+      "description": "Sun-drenched floating archipelagos riding steady trade winds above an endless alabaster cloud sea.",
+      "difficultyTier": 1,
+      "difficultyLabel": "Tier I · Standard",
+      "landmarkStyle": "floating_islands",
+      "accentColor": "#38bdf8",
+      "badgeColor": "#0284c7",
+      "unlockOrder": 0,
+      "unlockPrevMapId": null,
+      "unlockGoldCost": 0,
+      "enemyHpMul": 1.0,
+      "enemyDamageMul": 1.0,
+      "enemySpeedMul": 1.0,
+      "spawnRateMul": 1.0,
+      "maxActiveBonus": 0,
+      "eliteChanceBonus": 0.0,
+      "windStrengthMul": 1.0,
+      "goldMul": 1.0,
+      "xpMul": 1.0,
+      "enemyWeights": {
+        "wasp": 0.44,
+        "biplane": 0.24,
+        "kamikaze": 0.12,
+        "gunboat": 0.13,
+        "dirigible": 0.07
+      },
+      "periodicBosses": [
+        {
+          "id": "ironclad_raider",
+          "name": "Ironclad Raider",
+          "title": "Armored Gunship Boss",
+          "chassis": "gunboat",
+          "scaleMul": 1.5,
+          "baseHp": 340,
+          "auraHex": "#facc15"
+        },
+        {
+          "id": "crimson_zephyr",
+          "name": "Crimson Zephyr",
+          "title": "Bombardier Dirigible Boss",
+          "chassis": "dirigible",
+          "scaleMul": 1.42,
+          "baseHp": 520,
+          "auraHex": "#f97316"
+        }
+      ],
+      "finalBossName": "Sovereign Sky-Titan",
+      "finalBossTitle": "Colossal Imperial Dreadnought",
+      "finalBossAuraHex": "#facc15",
+      "finalBossHpMul": 1.0,
+      "finalBossStyle": "balanced",
+      "enemyVisuals": {
+        "hullTintHex": "#ffffff",
+        "emissiveHex": "#000000",
+        "emissiveIntensity": 0.0,
+        "accentGlowHex": "#ff9e44"
+      },
+      "environment": {
+        "skyPalettes": [
+          { "zenith": "#255890", "midSky": "#699dc8", "horizon": "#d6e6f2", "nadir": "#8ea8bd" },
+          { "zenith": "#1e4b84", "midSky": "#5a8ec0", "horizon": "#cde0f0", "nadir": "#7e9bb4" },
+          { "zenith": "#3c4b7e", "midSky": "#9e7d92", "horizon": "#ecc098", "nadir": "#9c8085" },
+          { "zenith": "#34376c", "midSky": "#98637a", "horizon": "#f2a57a", "nadir": "#7e5e6e" },
+          { "zenith": "#1f2448", "midSky": "#5b3b5d", "horizon": "#c97468", "nadir": "#46374b" }
+        ],
+        "sunColors": ["#fff4da", "#fff0ce", "#ffcf96", "#ffae73", "#f29985"],
+        "rimColors": ["#9fd3ff", "#8ec5f8", "#c9a4d8", "#b58ac2", "#8c7bb8"],
+        "cloudSeaShadowTint": [0.58, 0.66, 0.78],
+        "cloudSeaLitTint": [0.86, 0.91, 0.97],
+        "passThroughCloudHex": "#ffffff",
+        "islandTintHex": "#ffffff",
+        "islandEmissiveHex": "#000000",
+        "islandEmissiveIntensity": 0.0,
+        "islandScaleMul": 1.0,
+        "moteColorHex": "#e8f6ff",
+        "moteGoldHex": "#fde68a",
+        "sunbeamColorHex": "#ffe9be",
+        "sunbeamVisibilityMul": 1.0,
+        "weatherWeights": { "clear": 0.36, "rain": 0.28, "fog": 0.18, "storm": 0.12, "snow": 0.06 },
+        "bossWaveWeather": "storm"
+      }
+    },
+    {
+      "id": "iron_metropolis",
+      "name": "Cloudspire City",
+      "subtitle": "Skyscraper Megacity",
+      "description": "Colossal art-deco skyscrapers pierce up from below the smog deck, guarded by rapid interceptor squadrons and patrol cruisers.",
+      "difficultyTier": 2,
+      "difficultyLabel": "Tier II · Veteran",
+      "landmarkStyle": "skyscrapers",
+      "accentColor": "#f59e0b",
+      "badgeColor": "#b45309",
+      "unlockOrder": 1,
+      "unlockPrevMapId": "azure_archipelago",
+      "unlockGoldCost": 280,
+      "enemyHpMul": 1.24,
+      "enemyDamageMul": 1.16,
+      "enemySpeedMul": 1.12,
+      "spawnRateMul": 1.14,
+      "maxActiveBonus": 4,
+      "eliteChanceBonus": 0.03,
+      "windStrengthMul": 1.1,
+      "goldMul": 1.32,
+      "xpMul": 1.18,
+      "enemyWeights": {
+        "wasp": 0.22,
+        "biplane": 0.36,
+        "kamikaze": 0.16,
+        "gunboat": 0.2,
+        "dirigible": 0.06
+      },
+      "periodicBosses": [
+        {
+          "id": "metro_interceptor",
+          "name": "Skyline Baron",
+          "title": "Supersonic Ace Boss",
+          "chassis": "biplane",
+          "scaleMul": 1.85,
+          "baseHp": 560,
+          "auraHex": "#38bdf8"
+        },
+        {
+          "id": "aegis_patrol",
+          "name": "Aegis Cruiser",
+          "title": "Heavy Metro Gunboat",
+          "chassis": "gunboat",
+          "scaleMul": 1.72,
+          "baseHp": 720,
+          "auraHex": "#f59e0b"
+        }
+      ],
+      "finalBossName": "Metropolis Sovereign",
+      "finalBossTitle": "Colossal Sky-Citadel Carrier",
+      "finalBossAuraHex": "#f59e0b",
+      "finalBossHpMul": 1.28,
+      "finalBossStyle": "carrier",
+      "enemyVisuals": {
+        "hullTintHex": "#9fb8d1",
+        "emissiveHex": "#0ea5e9",
+        "emissiveIntensity": 0.24,
+        "accentGlowHex": "#38bdf8"
+      },
+      "environment": {
+        "skyPalettes": [
+          { "zenith": "#132238", "midSky": "#2d4c6e", "horizon": "#d6a46f", "nadir": "#243042" },
+          { "zenith": "#101c30", "midSky": "#274161", "horizon": "#cc935c", "nadir": "#1e2838" },
+          { "zenith": "#0d1628", "midSky": "#233654", "horizon": "#bf7e4d", "nadir": "#182030" },
+          { "zenith": "#0a1120", "midSky": "#1c2b47", "horizon": "#a86942", "nadir": "#131926" },
+          { "zenith": "#070c18", "midSky": "#162038", "horizon": "#8c5338", "nadir": "#0e121e" }
+        ],
+        "sunColors": ["#ffd89e", "#ffc880", "#f5b064", "#e89854", "#d9824a"],
+        "rimColors": ["#7dd3fc", "#38bdf8", "#60a5fa", "#818cf8", "#a5b4fc"],
+        "cloudSeaShadowTint": [0.32, 0.38, 0.5],
+        "cloudSeaLitTint": [0.85, 0.78, 0.68],
+        "passThroughCloudHex": "#d8cfbe",
+        "islandTintHex": "#9fb2c7",
+        "islandEmissiveHex": "#d97706",
+        "islandEmissiveIntensity": 0.18,
+        "islandScaleMul": 1.0,
+        "moteColorHex": "#fde68a",
+        "moteGoldHex": "#38bdf8",
+        "sunbeamColorHex": "#ffd08a",
+        "sunbeamVisibilityMul": 0.85,
+        "weatherWeights": { "fog": 0.34, "rain": 0.3, "clear": 0.24, "storm": 0.12, "snow": 0.0 },
+        "bossWaveWeather": "rain"
+      }
+    },
+    {
+      "id": "crimson_caldera",
+      "name": "Crimson Caldera",
+      "subtitle": "Volcanic Basalt Spires",
+      "description": "Jagged magma chimneys erupt from below the ash sea, swarming with kamikaze fireships and incendiary bombardiers.",
+      "difficultyTier": 3,
+      "difficultyLabel": "Tier III · Hard",
+      "landmarkStyle": "volcanic_spires",
+      "accentColor": "#fb923c",
+      "badgeColor": "#c2410c",
+      "unlockOrder": 2,
+      "unlockPrevMapId": "iron_metropolis",
+      "unlockGoldCost": 520,
+      "enemyHpMul": 1.48,
+      "enemyDamageMul": 1.3,
+      "enemySpeedMul": 1.18,
+      "spawnRateMul": 1.24,
+      "maxActiveBonus": 7,
+      "eliteChanceBonus": 0.06,
+      "windStrengthMul": 1.18,
+      "goldMul": 1.6,
+      "xpMul": 1.32,
+      "enemyWeights": {
+        "wasp": 0.18,
+        "biplane": 0.16,
+        "kamikaze": 0.34,
+        "gunboat": 0.14,
+        "dirigible": 0.18
+      },
+      "periodicBosses": [
+        {
+          "id": "magma_zeppelin",
+          "name": "Cinder Leviathan",
+          "title": "Pyro Dirigible Boss",
+          "chassis": "dirigible",
+          "scaleMul": 1.65,
+          "baseHp": 860,
+          "auraHex": "#fb923c"
+        },
+        {
+          "id": "vulcan_dreadnought",
+          "name": "Vulcan Bastion",
+          "title": "Molten Vanguard Boss",
+          "chassis": "boss",
+          "scaleMul": 0.96,
+          "baseHp": 1050,
+          "auraHex": "#ef4444"
+        }
+      ],
+      "finalBossName": "Ignis Behemoth",
+      "finalBossTitle": "Colossal Caldera Fortress",
+      "finalBossAuraHex": "#fb923c",
+      "finalBossHpMul": 1.55,
+      "finalBossStyle": "artillery",
+      "enemyVisuals": {
+        "hullTintHex": "#8c6158",
+        "emissiveHex": "#ea580c",
+        "emissiveIntensity": 0.34,
+        "accentGlowHex": "#ff6a1a"
+      },
+      "environment": {
+        "skyPalettes": [
+          { "zenith": "#38181f", "midSky": "#8f3c2d", "horizon": "#f29d5e", "nadir": "#5c271d" },
+          { "zenith": "#32141c", "midSky": "#823326", "horizon": "#eb8849", "nadir": "#4f2018" },
+          { "zenith": "#2a111a", "midSky": "#752822", "horizon": "#e06d38", "nadir": "#451914" },
+          { "zenith": "#220c14", "midSky": "#641f1c", "horizon": "#cf532d", "nadir": "#3a120f" },
+          { "zenith": "#17070c", "midSky": "#4a1617", "horizon": "#b83b24", "nadir": "#290b0a" }
+        ],
+        "sunColors": ["#ffd29d", "#ffba75", "#ff9e52", "#ff7f3d", "#ff5f30"],
+        "rimColors": ["#ffb37a", "#f5965b", "#e87846", "#d95b36", "#c4452b"],
+        "cloudSeaShadowTint": [0.46, 0.25, 0.22],
+        "cloudSeaLitTint": [0.96, 0.66, 0.44],
+        "passThroughCloudHex": "#f2bfa0",
+        "islandTintHex": "#8a685c",
+        "islandEmissiveHex": "#6e220c",
+        "islandEmissiveIntensity": 0.28,
+        "islandScaleMul": 1.12,
+        "moteColorHex": "#ff9e52",
+        "moteGoldHex": "#ffea78",
+        "sunbeamColorHex": "#ffb466",
+        "sunbeamVisibilityMul": 0.92,
+        "weatherWeights": { "clear": 0.42, "fog": 0.28, "storm": 0.24, "rain": 0.06, "snow": 0.0 },
+        "bossWaveWeather": "storm"
+      }
+    },
+    {
+      "id": "frostbite_spire",
+      "name": "Frostbite Spire",
+      "subtitle": "Glacial Crystal Pillars",
+      "description": "Razor-sharp glacial obelisks thrust from the frozen abyss beneath lethal polar jet streams and relentless ace squadrons.",
+      "difficultyTier": 4,
+      "difficultyLabel": "Tier IV · Brutal",
+      "landmarkStyle": "glacial_spires",
+      "accentColor": "#67e8f9",
+      "badgeColor": "#0e7490",
+      "unlockOrder": 3,
+      "unlockPrevMapId": "crimson_caldera",
+      "unlockGoldCost": 820,
+      "enemyHpMul": 1.78,
+      "enemyDamageMul": 1.46,
+      "enemySpeedMul": 1.26,
+      "spawnRateMul": 1.34,
+      "maxActiveBonus": 10,
+      "eliteChanceBonus": 0.09,
+      "windStrengthMul": 1.28,
+      "goldMul": 1.95,
+      "xpMul": 1.48,
+      "enemyWeights": {
+        "wasp": 0.26,
+        "biplane": 0.3,
+        "kamikaze": 0.14,
+        "gunboat": 0.16,
+        "dirigible": 0.14
+      },
+      "periodicBosses": [
+        {
+          "id": "frost_valkyrie",
+          "name": "Boreal Valkyrie",
+          "title": "Cryo Ace Boss",
+          "chassis": "biplane",
+          "scaleMul": 2.0,
+          "baseHp": 920,
+          "auraHex": "#67e8f9"
+        },
+        {
+          "id": "glacier_fortress",
+          "name": "Permafrost Hulk",
+          "title": "Armored Ice Dreadnought",
+          "chassis": "boss",
+          "scaleMul": 1.08,
+          "baseHp": 1350,
+          "auraHex": "#38bdf8"
+        }
+      ],
+      "finalBossName": "Glacius Leviathan",
+      "finalBossTitle": "Colossal Polar Citadel",
+      "finalBossAuraHex": "#67e8f9",
+      "finalBossHpMul": 1.9,
+      "finalBossStyle": "lancer",
+      "enemyVisuals": {
+        "hullTintHex": "#b8e6f5",
+        "emissiveHex": "#06b6d4",
+        "emissiveIntensity": 0.26,
+        "accentGlowHex": "#67e8f9"
+      },
+      "environment": {
+        "skyPalettes": [
+          { "zenith": "#0d354f", "midSky": "#2f7a96", "horizon": "#cdeef7", "nadir": "#608fa3" },
+          { "zenith": "#0b2d4a", "midSky": "#246b8a", "horizon": "#bce5f2", "nadir": "#527f96" },
+          { "zenith": "#0c2745", "midSky": "#1d5d7e", "horizon": "#a6d8eb", "nadir": "#456e87" },
+          { "zenith": "#091e3a", "midSky": "#194f70", "horizon": "#8dc8e0", "nadir": "#365b75" },
+          { "zenith": "#06152b", "midSky": "#143f61", "horizon": "#74b6d4", "nadir": "#274761" }
+        ],
+        "sunColors": ["#e8fbff", "#d4f5ff", "#bfecff", "#a6e1ff", "#8fd5ff"],
+        "rimColors": ["#6ee7b7", "#5eead4", "#67e8f9", "#7dd3fc", "#93c5fd"],
+        "cloudSeaShadowTint": [0.46, 0.65, 0.78],
+        "cloudSeaLitTint": [0.88, 0.97, 1.0],
+        "passThroughCloudHex": "#dff6ff",
+        "islandTintHex": "#b8e2f2",
+        "islandEmissiveHex": "#0f4c66",
+        "islandEmissiveIntensity": 0.22,
+        "islandScaleMul": 1.08,
+        "moteColorHex": "#cffafe",
+        "moteGoldHex": "#6ee7b7",
+        "sunbeamColorHex": "#bae6fd",
+        "sunbeamVisibilityMul": 0.86,
+        "weatherWeights": { "snow": 0.48, "fog": 0.22, "clear": 0.18, "storm": 0.12, "rain": 0.0 },
+        "bossWaveWeather": "snow"
+      }
+    },
+    {
+      "id": "aether_maelstrom",
+      "name": "Aether Maelstrom",
+      "subtitle": "Void Monolith Abyss",
+      "description": "Ancient obsidian obelisks and floating rift rings rise from a violet hurricane, teeming with elite armadas and cataclysmic dreadnoughts.",
+      "difficultyTier": 5,
+      "difficultyLabel": "Tier V · Cataclysm",
+      "landmarkStyle": "void_monoliths",
+      "accentColor": "#c084fc",
+      "badgeColor": "#7e22ce",
+      "unlockOrder": 4,
+      "unlockPrevMapId": "frostbite_spire",
+      "unlockGoldCost": 1200,
+      "enemyHpMul": 2.15,
+      "enemyDamageMul": 1.65,
+      "enemySpeedMul": 1.34,
+      "spawnRateMul": 1.45,
+      "maxActiveBonus": 14,
+      "eliteChanceBonus": 0.14,
+      "windStrengthMul": 1.38,
+      "goldMul": 2.4,
+      "xpMul": 1.7,
+      "enemyWeights": {
+        "wasp": 0.14,
+        "biplane": 0.2,
+        "kamikaze": 0.24,
+        "gunboat": 0.22,
+        "dirigible": 0.2
+      },
+      "periodicBosses": [
+        {
+          "id": "void_corsair",
+          "name": "Rift Dread-Cruiser",
+          "title": "Abyssal Gunship Boss",
+          "chassis": "gunboat",
+          "scaleMul": 1.88,
+          "baseHp": 1220,
+          "auraHex": "#c084fc"
+        },
+        {
+          "id": "storm_titan",
+          "name": "Maelstrom Harbinger",
+          "title": "Void Vanguard Boss",
+          "chassis": "boss",
+          "scaleMul": 1.18,
+          "baseHp": 1680,
+          "auraHex": "#e879f9"
+        }
+      ],
+      "finalBossName": "Tempest Archon",
+      "finalBossTitle": "Colossal Void Dreadnought",
+      "finalBossAuraHex": "#c084fc",
+      "finalBossHpMul": 2.35,
+      "finalBossStyle": "cataclysm",
+      "enemyVisuals": {
+        "hullTintHex": "#8a70ad",
+        "emissiveHex": "#9333ea",
+        "emissiveIntensity": 0.38,
+        "accentGlowHex": "#e879f9"
+      },
+      "environment": {
+        "skyPalettes": [
+          { "zenith": "#150c2e", "midSky": "#3f226b", "horizon": "#9b6bc7", "nadir": "#2d194d" },
+          { "zenith": "#120a29", "midSky": "#361c61", "horizon": "#8d5ec2", "nadir": "#261442" },
+          { "zenith": "#0e0824", "midSky": "#2e1657", "horizon": "#7f4fb8", "nadir": "#1f1038" },
+          { "zenith": "#0a061c", "midSky": "#25114a", "horizon": "#6e42a6", "nadir": "#180c2e" },
+          { "zenith": "#060314", "midSky": "#1c0c3d", "horizon": "#5b3694", "nadir": "#120824" }
+        ],
+        "sunColors": ["#e9d5ff", "#d8b4fe", "#c084fc", "#a855f7", "#9333ea"],
+        "rimColors": ["#38bdf8", "#67e8f9", "#a78bfa", "#c084fc", "#e879f9"],
+        "cloudSeaShadowTint": [0.24, 0.16, 0.38],
+        "cloudSeaLitTint": [0.72, 0.56, 0.92],
+        "passThroughCloudHex": "#cbb5e8",
+        "islandTintHex": "#6f5d85",
+        "islandEmissiveHex": "#3b1766",
+        "islandEmissiveIntensity": 0.32,
+        "islandScaleMul": 1.18,
+        "moteColorHex": "#c084fc",
+        "moteGoldHex": "#38bdf8",
+        "sunbeamColorHex": "#c4b5fd",
+        "sunbeamVisibilityMul": 0.78,
+        "weatherWeights": { "storm": 0.52, "rain": 0.22, "fog": 0.16, "clear": 0.1, "snow": 0.0 },
+        "bossWaveWeather": "storm"
+      }
+    }
+  ]
+}

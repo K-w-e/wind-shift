@@ -1,0 +1,70 @@
+{
+  "player": {
+    "baseTurnRate": 1.85,
+    "turnResponse": 11.5
+  },
+  "weapons": {
+    "broadside_cannons": { "baseDamage": 13, "perLevel": 5.5, "evolvedMul": 1.45 },
+    "sky_turret": { "baseDamage": 9.5, "perLevel": 4.0, "evolvedMul": 1.35 },
+    "blade_orbitals": { "baseDamage": 11, "perLevel": 6.0, "evolvedMul": 1.55 },
+    "homing_rockets": { "baseDamage": 18, "perLevel": 7.5, "evolvedMul": 1.45 },
+    "tesla_spire": { "baseDamage": 17, "perLevel": 6.5, "evolvedMul": 1.4 },
+    "flak_mortar": { "baseDamage": 20, "perLevel": 8.5, "evolvedMul": 1.5 },
+    "wind_boomerang": { "baseDamage": 16, "perLevel": 6.5, "evolvedMul": 1.55 },
+    "escort_drone": { "baseDamage": 9.5, "perLevel": 4.0, "evolvedMul": 1.35 },
+    "gale_harpoon": { "baseDamage": 22, "perLevel": 8.0, "evolvedMul": 1.5 },
+    "sky_mines": { "baseDamage": 24, "perLevel": 9.0, "evolvedMul": 1.55 }
+  },
+  "rareSpawn": {
+    "baseChance": 0.015,
+    "perWaveChance": 0.01,
+    "maxChance": 0.05
+  },
+  "crateDrops": {
+    "eliteDropChance": 0.48,
+    "eliteChestChance": 0.16,
+    "dirigibleDropChance": 0.12,
+    "dirigibleChestChance": 0.03,
+    "gunboatDropChance": 0.05,
+    "gunboatChestChance": 0.015
+  },
+  "windLayers": {
+    "lowMaxAltitude": 36,
+    "midMaxAltitude": 64,
+    "strata": {
+      "low": { "angleOffsetDeg": -120, "strengthMul": 0.92 },
+      "mid": { "angleOffsetDeg": 0, "strengthMul": 1.0 },
+      "jet": { "angleOffsetDeg": 120, "strengthMul": 1.18 }
+    },
+    "transitionPulseCooldown": 1.6
+  },
+  "windStances": {
+    "tailwind": {
+      "projectileSpeedMul": 1.4,
+      "fireRateMul": 1.25,
+      "damageMul": 0.9,
+      "areaMul": 0.95,
+      "critBonus": 0.0,
+      "pierceBonus": 0,
+      "knockbackForce": 0
+    },
+    "crosswind": {
+      "projectileSpeedMul": 1.0,
+      "fireRateMul": 1.0,
+      "damageMul": 1.0,
+      "areaMul": 1.3,
+      "critBonus": 0.05,
+      "pierceBonus": 1,
+      "knockbackForce": 4
+    },
+    "headwind": {
+      "projectileSpeedMul": 0.75,
+      "fireRateMul": 0.92,
+      "damageMul": 1.45,
+      "areaMul": 1.12,
+      "critBonus": 0.2,
+      "pierceBonus": 0,
+      "knockbackForce": 14
+    }
+  }
+}

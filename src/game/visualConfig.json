@@ -1,0 +1,96 @@
+{
+  "bloom": {
+    "strength": 0.24,
+    "radius": 0.45,
+    "threshold": 1.35,
+    "resolutionScale": 0.5,
+    "maxPixelRatio": 1.5,
+    "stormBonus": 0.14,
+    "shiftBonus": 0.12
+  },
+  "postFx": {
+    "vignetteStrength": 0.22,
+    "vignetteSoftness": 0.64,
+    "lowHpVignetteBoost": 0.34,
+    "chromaticBase": 0.0003,
+    "chromaticDashBoost": 0.0032,
+    "chromaticShiftBoost": 0.0024,
+    "chromaticHitBoost": 0.0038,
+    "saturation": 1.08,
+    "contrast": 1.04,
+    "warmth": 0.018,
+    "sunShaftStrength": 0.075
+  },
+  "sky": {
+    "domeRadius": 880,
+    "cirrusSpeed": 0.012,
+    "cirrusIntensity": 0.32,
+    "starThreshold": 0.35,
+    "sunDiscSize": 190.0,
+    "sunCoronaPower": 16.0,
+    "sunCoronaIntensity": 0.26
+  },
+  "cloudSea": {
+    "upperRadius": 740,
+    "upperUvScale": 0.0044,
+    "upperAlpha": 0.94,
+    "lowerRadius": 800,
+    "lowerUvScale": 0.0024,
+    "lowerAlpha": 0.85,
+    "silverLiningStrength": 0.18
+  },
+  "sunbeams": {
+    "count": 7,
+    "radius": 18,
+    "height": 230,
+    "spread": 135,
+    "baseOpacity": 0.042,
+    "color": "#ffe9be"
+  },
+  "aetherMotes": {
+    "count": 220,
+    "spreadXZ": 165,
+    "spreadY": 85,
+    "baseSize": 3.2,
+    "color": "#e8f6ff",
+    "goldColor": "#fde68a"
+  },
+  "lighting": {
+    "poolSize": 3,
+    "playerLightIntensity": 0.75,
+    "playerLightDistance": 32,
+    "playerDashIntensity": 2.2,
+    "playerBurnIntensity": 2.4,
+    "explosionIntensity": 12.0,
+    "explosionDistance": 64,
+    "explosionDuration": 0.45,
+    "lightningIntensity": 14.0,
+    "lightningDistance": 90,
+    "lightningDuration": 0.26,
+    "waveSunColors": [
+      "#fff4da",
+      "#fff0ce",
+      "#ffcf96",
+      "#ffae73",
+      "#f29985"
+    ],
+    "waveRimColors": [
+      "#9fd3ff",
+      "#8ec5f8",
+      "#c9a4d8",
+      "#b58ac2",
+      "#8c7bb8"
+    ],
+    "stormFlashColor": "#cfeaff",
+    "baseExposure": 1.04
+  },
+  "windStanceFx": {
+    "pulseDuration": 0.42,
+    "pulseStartRadius": 2.4,
+    "pulseEndRadius": 18.0,
+    "pulseSparkCount": 18,
+    "tailwind": { "hex": "#38bdf8", "r": 0.28, "g": 0.86, "b": 1.0 },
+    "crosswind": { "hex": "#f3cf7a", "r": 0.96, "g": 0.82, "b": 0.44 },
+    "headwind": { "hex": "#fb7185", "r": 1.0, "g": 0.42, "b": 0.24 }
+  }
+}

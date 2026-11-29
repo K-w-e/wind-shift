@@ -1,0 +1,52 @@
+{
+  "baseBottomY": -44,
+  "floating_islands": [
+    { "x": 115, "y": 20, "z": -95, "scale": 1.15 },
+    { "x": -145, "y": 58, "z": -110, "scale": 1.0 },
+    { "x": 155, "y": 64, "z": 125, "scale": 1.2 },
+    { "x": -120, "y": 16, "z": 138, "scale": 1.1 },
+    { "x": 18, "y": 82, "z": -190, "scale": 0.95 }
+  ],
+  "skyscrapers": [
+    { "x": 96, "z": -88, "width": 18, "depth": 18, "topY": 78, "spireHeight": 18, "rotY": 0.2 },
+    { "x": -118, "z": -94, "width": 22, "depth": 16, "topY": 88, "spireHeight": 22, "rotY": 0.65 },
+    { "x": 148, "z": 92, "width": 16, "depth": 20, "topY": 66, "spireHeight": 14, "rotY": 1.1 },
+    { "x": -132, "z": 118, "width": 20, "depth": 20, "topY": 82, "spireHeight": 20, "rotY": 0.1 },
+    { "x": 22, "z": -168, "width": 24, "depth": 18, "topY": 92, "spireHeight": 24, "rotY": 0.45 },
+    { "x": -48, "z": 156, "width": 17, "depth": 17, "topY": 62, "spireHeight": 16, "rotY": 0.9 },
+    { "x": 185, "z": -24, "width": 19, "depth": 15, "topY": 72, "spireHeight": 15, "rotY": 1.35 },
+    { "x": -192, "z": 18, "width": 21, "depth": 19, "topY": 84, "spireHeight": 20, "rotY": 0.35 },
+    { "x": 64, "z": 182, "width": 15, "depth": 15, "topY": 56, "spireHeight": 14, "rotY": 0.8 },
+    { "x": -175, "z": -175, "width": 20, "depth": 22, "topY": 76, "spireHeight": 18, "rotY": 1.2 }
+  ],
+  "volcanic_spires": [
+    { "x": 108, "z": -92, "radius": 15, "topY": 68 },
+    { "x": -134, "z": -102, "radius": 18, "topY": 82 },
+    { "x": 152, "z": 110, "radius": 14, "topY": 58 },
+    { "x": -126, "z": 128, "radius": 17, "topY": 74 },
+    { "x": 24, "z": -178, "radius": 20, "topY": 86 },
+    { "x": -62, "z": 168, "radius": 13, "topY": 52 },
+    { "x": 188, "z": -18, "radius": 16, "topY": 64 },
+    { "x": -185, "z": 24, "radius": 15, "topY": 72 }
+  ],
+  "glacial_spires": [
+    { "x": 102, "z": -96, "radius": 13, "topY": 76 },
+    { "x": -138, "z": -106, "radius": 15, "topY": 88 },
+    { "x": 146, "z": 108, "radius": 12, "topY": 64 },
+    { "x": -122, "z": 132, "radius": 14, "topY": 80 },
+    { "x": 18, "z": -182, "radius": 16, "topY": 90 },
+    { "x": -56, "z": 170, "radius": 11, "topY": 58 },
+    { "x": 186, "z": -22, "radius": 14, "topY": 70 },
+    { "x": -190, "z": 18, "radius": 13, "topY": 78 }
+  ],
+  "void_monoliths": [
+    { "x": 104, "z": -94, "radius": 13, "topY": 78 },
+    { "x": -132, "z": -108, "radius": 15, "topY": 90 },
+    { "x": 150, "z": 104, "radius": 12, "topY": 66 },
+    { "x": -128, "z": 134, "radius": 14, "topY": 82 },
+    { "x": 20, "z": -176, "radius": 16, "topY": 92 },
+    { "x": -58, "z": 166, "radius": 12, "topY": 60 },
+    { "x": 184, "z": -26, "radius": 13, "topY": 74 },
+    { "x": -188, "z": 22, "radius": 14, "topY": 84 }
+  ]
+}

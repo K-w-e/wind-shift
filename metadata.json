@@ -1,0 +1,5 @@
+{
+  "name": "Wind Shift",
+  "description": "3D sprite-stacked aerial roguelike survivor where shifting winds power your airship, auto-weapons, and boss battles.",
+  "requestFramePermissions": []
+}

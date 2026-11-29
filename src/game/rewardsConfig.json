@@ -1,0 +1,34 @@
+{
+  "shipUnlocks": {
+    "sky_lancer": {
+      "requiredClearedMapId": "iron_metropolis",
+      "rewardLabel": "Cloudspire City Clear Reward"
+    },
+    "tempest_dreadnought": {
+      "requiredClearedMapId": "crimson_caldera",
+      "rewardLabel": "Crimson Caldera Clear Reward"
+    }
+  },
+  "tierMasteries": [
+    {
+      "id": "polar_mastery",
+      "requiredClearedMapId": "frostbite_spire",
+      "name": "Polar Mastery",
+      "summary": "+10% permanent flight speed & +15% Gold on all runs",
+      "speedBonus": 0.1,
+      "goldBonus": 0.15,
+      "damageBonus": 0.0,
+      "rerollBonus": 0
+    },
+    {
+      "id": "archon_mastery",
+      "requiredClearedMapId": "aether_maelstrom",
+      "name": "Archon Mastery",
+      "summary": "+15% permanent global damage & +1 extra Reroll",
+      "speedBonus": 0.0,
+      "goldBonus": 0.0,
+      "damageBonus": 0.15,
+      "rerollBonus": 1
+    }
+  ]
+}
